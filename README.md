@@ -1,3 +1,5 @@
+![Hanekawa Hasumi (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Hanekawa Hasumi (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
